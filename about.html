@@ -3,90 +3,68 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>About — Phuong Thao</title>
-<meta name="description" content="The non-linear path of Phuong Thao: two product internships, an F&B franchise, and a B2B SaaS contributor role." />
+<title>About — Phương Thảo</title>
+<meta name="description" content="The non-linear path of Phương Thảo: two product internships, an F&B franchise, and a B2B SaaS contributor role." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<!-- ===== NAVIGATION ===== -->
 <nav class="nav">
-  <a href="index.html#works">works</a>
-  <a href="about.html" class="active">about</a>
-  <a href="index.html" class="nav-logo">phương thảo</a>
-  <a href="index.html#skills">skills</a>
-  <a href="contact.html">say hi</a>
+  <a href="index.html" class="nav-logo">Phương Thảo</a>
+  <div class="nav-links">
+    <a href="index.html#works" class="hide-mobile">Works</a>
+    <a href="index.html#experience" class="hide-mobile">Experience</a>
+    <a href="about.html" class="active">About</a>
+    <a href="contact.html" class="nav-cta">Say hi</a>
+  </div>
 </nav>
 
-<!-- ===== about hero ===== -->
-<section class="section section-narrow" style="padding-top:4rem;">
-  <div style="text-align:center; margin-bottom: 2rem;">
-    <svg width="58" height="40" viewBox="0 0 100 60" style="color:#FF2200; margin-bottom:1rem;" aria-hidden="true">
-      <path d="M10 55 A 40 40 0 0 1 90 55" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <path d="M20 55 A 30 30 0 0 1 80 55" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/>
-      <path d="M30 55 A 20 20 0 0 1 70 55" stroke="currentColor" stroke-width="5" fill="none" stroke-linecap="round"/>
-    </svg>
-    <h1 class="serif">Behind the slides</h1>
-    <p style="margin: 1.5rem auto 0;">
-      Finally, meet the person behind the case studies — a quick peek into how I got here, and what each chapter taught me.
-    </p>
-  </div>
+<!-- ===== ABOUT HERO ===== -->
+<div class="about-hero">
+  <p class="eyebrow">About me</p>
+  <h1>Behind the<br><em>case studies.</em></h1>
+  <p>A bilingual product builder from Hanoi with an entrepreneur's instincts and a researcher's ear. Here's the path that got me here.</p>
+</div>
 
-  <div style="margin-top: 3rem;">
-    <p style="margin: 0 auto 1.2rem;">
-      I'm <strong>Phương Thảo</strong>, based in Hanoi. I studied Business English at UEH and stumbled into product through a translation app for Shopify merchants. That side door turned into a real path — from supporting senior PMs, to running my own business, to driving research for a B2B SaaS that landed its first paying customers.
-    </p>
-    <p style="margin: 0 auto 1.2rem;">
-      I grew up bilingual (Vietnamese, English), which probably explains why I love user interviews. There's nothing quite like watching the words people use to describe a problem and realizing the spec was wrong.
-    </p>
-    <p style="margin: 0 auto;">
-      I'm now looking for an Associate Product Manager / Product Owner role on a B2B SaaS or growth-focused team — somewhere I can own product workstreams end-to-end.
-    </p>
-  </div>
-</section>
-
-<!-- ===== collage with avatar + flag accents ===== -->
-<div class="collage" aria-hidden="true">
-  <div class="collage-photo">
-    <img src="assets/avatar.png" alt="Phuong Thao avatar">
-    <span class="flag">🇻🇳</span>
-  </div>
-  <div class="collage-photo" style="background:#6DD4F0; padding:0; overflow:hidden;">
-    <div style="aspect-ratio:1; display:flex; align-items:center; justify-content:center;">
-      <svg width="80%" viewBox="0 0 100 100"><g fill="#1B1ECC"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(60 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(120 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(240 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(300 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#FF2200"/></svg>
-    </div>
-    <span class="flag">☕</span>
-  </div>
-  <div class="collage-photo" style="background:#F5C842; padding:0; overflow:hidden;">
-    <div style="aspect-ratio:1; display:flex; align-items:center; justify-content:center;">
-      <svg width="70%" viewBox="0 0 100 100" fill="none" stroke="#1A1A1A" stroke-width="3.5" stroke-linecap="round">
-        <rect x="20" y="14" width="60" height="76" rx="10"/>
-        <path d="M32 30 L 68 30 M 32 44 L 68 44 M 32 58 L 56 58"/>
-        <circle cx="50" cy="78" r="4" fill="#1A1A1A"/>
-      </svg>
-    </div>
-    <span class="flag">📋</span>
+<!-- ===== PHOTO ===== -->
+<div class="about-photo">
+  <div class="about-photo-inner">
+    <img src="assets/avatar.png" alt="Phương Thảo">
   </div>
 </div>
 
-<hr class="dashed-divider"/>
+<!-- ===== BIO ===== -->
+<div class="about-bio">
+  <div>
+    <p>I'm <strong>Phương Thảo</strong>, based in Hanoi. I studied Business English at UEH and stumbled into product through a translation app for Shopify merchants. That side door turned into a real path — from supporting senior PMs, to running my own business, to driving research for a B2B SaaS that landed its first paying customers.</p>
+    <p>I grew up bilingual (Vietnamese, English), which probably explains why I love user interviews. There's nothing quite like watching the words people use to describe a problem and realising the spec was wrong.</p>
+  </div>
+  <div>
+    <p>I'm now looking for an <strong>Associate Product Manager</strong> or <strong>Product Owner</strong> role on a B2B SaaS or growth-focused team — somewhere I can own product workstreams end-to-end.</p>
+    <p>Currently deepening expertise in mobile product analytics (Firebase, GA4, Appsflyer) and App Store Optimisation to grow into consumer mobile app roles.</p>
+  </div>
+</div>
 
-<!-- ===== chapters ===== -->
-<section class="section section-narrow">
-  <div style="text-align:center; margin-bottom: 3rem;">
-    <span class="eyebrow">four chapters</span>
-    <h2 class="serif" style="margin-top:.4rem;">The non-linear path</h2>
-    <p style="margin: 1rem auto 0;">Each chapter taught me something the next one needed. Here's how each shows up in how I work today.</p>
+<hr class="section-divider" style="max-width: 1000px; margin: 0 auto;">
+
+<!-- ===== CHAPTERS ===== -->
+<div class="chapters-section">
+  <div class="section-header" style="margin-bottom: 2.5rem;">
+    <p class="eyebrow">Four chapters</p>
+    <h2>The non-linear<br>path.</h2>
+    <p>Each chapter taught me something the next one needed.</p>
   </div>
 
   <article class="chapter">
     <div class="chapter-num">01</div>
     <div>
       <p class="chapter-meta">Sep 2022 – Oct 2023 · Firegroup Technology</p>
-      <h3 class="serif">Learning to listen — at scale.</h3>
-      <p>As a Product Management Intern supporting the Transcy team — a Shopify translation &amp; localization app serving 250K+ merchants — I synthesized 200+ merchant tickets and user interviews to surface recurring pain points and inform roadmap prioritization. I prepared product documentation (SRS, use cases, wireframes, interface mock-ups), tracked KPIs (onboarding completion, feature adoption), and coordinated with engineering on integration constraints and technical specs.</p>
+      <h3>Learning to listen — at scale.</h3>
+      <p>As a Product Management Intern supporting the Transcy team — a Shopify translation &amp; localisation app serving 250K+ merchants — I synthesised 200+ merchant tickets and user interviews to surface recurring pain points and inform roadmap prioritisation. I prepared product documentation (SRS, use cases, wireframes, interface mock-ups), tracked KPIs (onboarding completion, feature adoption), and coordinated with engineering on integration constraints and technical specs.</p>
       <div class="lesson"><strong>Lesson:</strong> messy merchant signals don't speak roadmap — you have to translate them. That translation step is most of the job.</div>
     </div>
   </article>
@@ -95,9 +73,9 @@
     <div class="chapter-num">02</div>
     <div>
       <p class="chapter-meta">Nov 2023 – May 2024 · Cho Tot (Carousell Group)</p>
-      <h3 class="serif">Research that pays the bills.</h3>
-      <p>As a Business Analyst Intern at Cho Tot — Vietnam's largest C2C marketplace — I designed and executed 3 user research projects whose insights enabled monetization of a new in-app advertising package. I managed CRM operations and launched targeted in-app communication campaigns, contributing to ~8% revenue uplift in the assigned category, and partnered cross-functionally with Product to triage application issues.</p>
-      <div class="lesson"><strong>Lesson:</strong> research isn't a deliverable, it's how monetization gets unstuck. The team that converts insight into pricing or packaging wins.</div>
+      <h3>Research that pays the bills.</h3>
+      <p>As a Business Analyst Intern at Cho Tot — Vietnam's largest C2C marketplace — I designed and executed 3 user research projects whose insights enabled monetisation of a new in-app advertising package. I managed CRM operations and launched targeted in-app communication campaigns, contributing to ~8% revenue uplift in the assigned category, and partnered cross-functionally with Product to triage application issues.</p>
+      <div class="lesson"><strong>Lesson:</strong> research isn't a deliverable, it's how monetisation gets unstuck. The team that converts insight into pricing or packaging wins.</div>
     </div>
   </article>
 
@@ -105,8 +83,8 @@
     <div class="chapter-num">03</div>
     <div>
       <p class="chapter-meta">Sep 2024 – May 2025 · Trung Nguyên E-Coffee Franchise</p>
-      <h3 class="serif">Owning the P&amp;L (and the espresso machine).</h3>
-      <p>I operated a Trung Nguyên E-Coffee franchise with full P&amp;L ownership — analyzing daily sales data, testing pricing strategies, managing operations, and building customer relationships in person. After 9 months, I transferred ownership of the franchise on my own terms.</p>
+      <h3>Owning the P&amp;L (and the espresso machine).</h3>
+      <p>I operated a Trung Nguyên E-Coffee franchise with full P&amp;L ownership — analysing daily sales data, testing pricing strategies, managing operations, and building customer relationships in person. After 9 months, I transferred ownership of the franchise on my own terms.</p>
       <div class="lesson"><strong>Lesson:</strong> when it's your money, you stop reading users, unit economics, and trade-offs as three separate things. They're one decision. I bring that lens to product now.</div>
     </div>
   </article>
@@ -114,59 +92,43 @@
   <article class="chapter">
     <div class="chapter-num">04</div>
     <div>
-      <p class="chapter-meta">Jun 2025 – Nov 2025 · zen8labs (B2B SaaS · ESG Compliance)</p>
-      <h3 class="serif">Shipping a B2B MVP that found its first customers.</h3>
-      <p>As Product Executive on a growth-focused team, I drove the user research workstream — 10+ interviews with C-suite, ESG experts, and SMEs — and the insights shaped MVP feature scoping for a platform that onboarded its first paying customers within 6 months. I owned sprint execution: wrote user stories with acceptance criteria in Jira, facilitated Scrum ceremonies (Planning, Review, Retro), unblocked engineering during 2-week sprints, and co-authored 2 Go-To-Market proposals presented to senior stakeholders and prospective partners.</p>
+      <p class="chapter-meta">Jun 2025 – Dec 2025 · zen8labs (B2B SaaS · ESG Compliance)</p>
+      <h3>Shipping a B2B MVP that found its first customers.</h3>
+      <p>As Product Executive on a growth-focused team, I drove the user research workstream — 12+ interviews with C-suite, ESG experts, and SMEs — and the insights shaped MVP feature scoping for a platform that onboarded its first paying customers within 6 months. I owned sprint execution: wrote user stories with acceptance criteria in Jira, facilitated Scrum ceremonies, unblocked engineering during 2-week sprints, and co-authored 2 GTM proposals presented to senior stakeholders.</p>
       <div class="lesson"><strong>Lesson:</strong> B2B sells on outcomes, not features — and a contributor PM can carry that conversation if the discovery work is done. The hard part is staying close enough to engineering to ship the right cut.</div>
     </div>
   </article>
 
   <article class="chapter">
-    <div class="chapter-num">→</div>
+    <div class="chapter-num" style="font-size: 2.5rem; padding-top: 0.4rem;">→</div>
     <div>
       <p class="chapter-meta">2026 onward</p>
-      <h3 class="serif">Ready to own the workstream end-to-end.</h3>
+      <h3>Ready to own the workstream end-to-end.</h3>
       <p>Looking for an APM / PO seat on a B2B SaaS or growth team where I can carry product workstreams from discovery to ship — bringing user research depth from Cho Tot &amp; Firegroup, P&amp;L instincts from the franchise, and B2B GTM repetitions from zen8labs.</p>
       <div class="lesson"><strong>What I'm bringing:</strong> entrepreneur grit + product craft + bilingual user research, and a healthy distrust of any roadmap that hasn't met an engineer.</div>
     </div>
   </article>
+
+</div>
+
+<!-- ===== CTA ===== -->
+<section class="cta-section">
+  <p class="eyebrow">Let's talk</p>
+  <h2>Like what you read?</h2>
+  <p>Hanoi-based, open to Ho Chi Minh City and remote. If your team is hiring or just wants to chat product, I'd love to hear from you.</p>
+  <a href="contact.html" class="btn-primary">Get in touch →</a>
 </section>
 
-<!-- ===== flower interstitial ===== -->
-<section class="flower-band">
-  <div class="flower-band-grid" aria-hidden="true">
-    <svg viewBox="0 0 100 100"><g fill="#FF2200"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(60 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(120 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(240 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(300 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#6DD4F0"/></svg>
-    <svg viewBox="0 0 100 100"><g fill="#6DD4F0"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(45 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(90 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(135 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(225 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(270 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(315 50 50)"/></g><ellipse cx="50" cy="50" rx="10" ry="7" fill="#1B1ECC"/></svg>
-    <svg viewBox="0 0 100 100"><g fill="#F5C842"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(72 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(144 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(216 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#F5A0C0"/></svg>
-    <svg viewBox="0 0 100 100"><g fill="#F5A0C0"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(60 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(120 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(240 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(300 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#1B1ECC"/></svg>
-    <svg viewBox="0 0 100 100"><g fill="#1B1ECC"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(45 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(90 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(135 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(225 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(270 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(315 50 50)"/></g><circle cx="50" cy="50" r="8" fill="#fff"/></svg>
-
-    <p class="flower-band-quote">Every chapter taught me something the next one needed.</p>
-
-    <svg viewBox="0 0 100 100"><g fill="#F5C842"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(60 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(120 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(240 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(300 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#FF2200"/></svg>
-    <svg viewBox="0 0 100 100"><g fill="#FF2200"><ellipse cx="50" cy="22" rx="9" ry="20"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(36 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(72 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(108 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(144 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(216 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(252 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(288 50 50)"/><ellipse cx="50" cy="22" rx="9" ry="20" transform="rotate(324 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#fff"/></svg>
-    <svg viewBox="0 0 100 100"><g fill="#6DD4F0"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(60 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(120 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(240 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(300 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#1B1ECC"/></svg>
-    <svg viewBox="0 0 100 100"><g fill="#F5A0C0"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(45 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(90 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(135 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(180 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(225 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(270 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(315 50 50)"/></g><circle cx="50" cy="50" r="8" fill="#F5C842"/></svg>
-    <svg viewBox="0 0 100 100"><g fill="#1B1ECC"><ellipse cx="50" cy="22" rx="11" ry="20"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(72 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(144 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(216 50 50)"/><ellipse cx="50" cy="22" rx="11" ry="20" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#F5C842"/></svg>
-  </div>
-</section>
-
-<!-- ===== contact CTA ===== -->
-<section class="cta-card">
-  <svg class="icon" viewBox="0 0 60 60" aria-hidden="true">
-    <path d="M14 18 L 30 32 L 46 18 M 14 18 L 14 44 L 46 44 L 46 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>
-  <p class="label">Like what you read?</p>
-  <a class="cta-huge" href="contact.html">Let's chat</a>
-</section>
-
+<!-- ===== FOOTER ===== -->
 <footer>
-  <div class="links">
-    <a href="index.html">works</a>
-    <a href="about.html">about</a>
-    <a href="contact.html">say hi</a>
+  <a href="index.html" class="footer-logo">Phương Thảo</a>
+  <div class="footer-links">
+    <a href="index.html#works">Works</a>
+    <a href="index.html#experience">Experience</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
   </div>
-  <p>© 2026 Phương Thảo · Hanoi, Vietnam</p>
+  <p>© 2026 · Hanoi, Vietnam</p>
 </footer>
 
 </body>
